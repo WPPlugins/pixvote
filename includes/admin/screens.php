@@ -152,56 +152,7 @@ add_action( 'admin_menu', function () {
 		'pickpoll-settings',
 		'pickpoll_page_settings'
 	);
-	if ( pickpoll_offers_pro() ) {
-		add_submenu_page(
-			'edit.php?post_type=pickpoll',
-			__( 'Pixvote Pro', 'pixvote' ),
-			'<span class="pp-menu-pro">' . esc_html__( 'Upgrade to Pro', 'pixvote' ) . '</span>',
-			'manage_options',
-			'pickpoll-pro',
-			'pickpoll_page_pro'
-		);
-	}
 } );
-
-/**
- * Address of the page where Pixvote Pro can be bought. Empty until Pro is on sale:
- * the "Upgrade to Pro" button and page stay hidden while it is. Set it by defining
- * PICKPOLL_PRO_URL in pixvote.php, or through the pickpoll_pro_url filter.
- */
-function pickpoll_pro_url() {
-	$url = defined( 'PICKPOLL_PRO_URL' ) ? (string) PICKPOLL_PRO_URL : '';
-	return esc_url_raw( (string) apply_filters( 'pickpoll_pro_url', $url ) );
-}
-
-/** Whether to offer the upgrade: Pro is on sale and not active on this site yet. */
-function pickpoll_offers_pro() {
-	return '' !== pickpoll_pro_url() && ! pickpoll_has_pro();
-}
-
-/** True once the separate Pixvote Pro add-on is active; it answers through this filter. */
-function pickpoll_has_pro() {
-	return (bool) apply_filters( 'pickpoll_has_pro', false );
-}
-
-/**
- * The Pro page. Its content is still to be filled in. The button leads to the
- * address given by the pickpoll_pro_url filter (the upgrade page).
- */
-function pickpoll_page_pro() {
-	$url = pickpoll_pro_url();
-	?>
-	<div class="wrap pp-wrap">
-		<h1 class="screen-reader-text"><?php esc_html_e( 'Pixvote Pro', 'pixvote' ); ?></h1>
-		<section class="pp-pro">
-			<span class="pp-pro-badge"><span class="dashicons dashicons-star-filled" aria-hidden="true"></span> Pro</span>
-			<h2><?php esc_html_e( 'Take your polls further with Pixvote Pro', 'pixvote' ); ?></h2>
-			<p><?php esc_html_e( 'Advanced tools for bigger polls, in a single upgrade. Everything you use today stays free.', 'pixvote' ); ?></p>
-			<a class="pp-pro-btn" href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener"><span class="dashicons dashicons-star-filled" aria-hidden="true"></span> <?php esc_html_e( 'Upgrade to Pro', 'pixvote' ); ?></a>
-		</section>
-	</div>
-	<?php
-}
 
 // The results page needs a poll, so it has no menu entry of its own; "All polls" stays highlighted.
 add_action( 'admin_head', function () {

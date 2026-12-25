@@ -46,3 +46,4 @@ if ( is_multisite() ) {
 	pickpoll_uninstall_site();
 }
 delete_metadata( 'user', 0, 'pickpoll_list_view', '', true );
+delete_metadata( 'user', 0, 'pickpoll_pro_box_hidden', '', true );

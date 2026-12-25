@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Pixvote 1.0.0\n"
+"Project-Id-Version: Pixvote 1.0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 12:27+0300\n"
+"POT-Creation-Date: 2026-12-25 15:05+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -43,7 +43,7 @@ msgid "Add to a page"
 msgstr ""
 
 #: ../includes/admin/editor.php:23 ../includes/admin/editor.php:294
-#: ../includes/admin/helpers.php:117 ../includes/admin/list.php:321
+#: ../includes/admin/helpers.php:117 ../includes/admin/list.php:324
 #: ../includes/admin/results.php:121 ../includes/admin/screens.php:142
 #: ../includes/admin/settings.php:153 ../includes/front.php:408
 #: ../includes/front.php:411
@@ -52,7 +52,7 @@ msgstr ""
 
 #. translators: %s: number of options
 #: ../includes/admin/editor.php:41 ../includes/admin/helpers.php:90
-#: ../includes/admin/list.php:294 ../includes/admin/results.php:101
+#: ../includes/admin/list.php:297 ../includes/admin/results.php:101
 #: ../includes/admin/results.php:240
 #, php-format
 msgid "%s option"
@@ -93,7 +93,7 @@ msgstr ""
 
 #. translators: %d: poll ID
 #: ../includes/admin/editor.php:64 ../includes/admin/helpers.php:69
-#: ../includes/admin/overview.php:66 ../includes/admin/overview.php:183
+#: ../includes/admin/overview.php:66 ../includes/admin/overview.php:185
 #: ../includes/admin/results.php:86 ../includes/front.php:140
 #, php-format
 msgid "Poll #%d"
@@ -107,23 +107,23 @@ msgid_plural "voters"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/admin/editor.php:71 ../includes/admin/editor.php:473
-#: ../includes/admin/list.php:292
+#: ../includes/admin/editor.php:71 ../includes/admin/editor.php:478
+#: ../includes/admin/list.php:295
 msgid "See the results"
 msgstr ""
 
-#: ../includes/admin/editor.php:73 ../includes/admin/editor.php:433
+#: ../includes/admin/editor.php:73 ../includes/admin/editor.php:438
 #: ../includes/admin/helpers.php:122 ../includes/admin/results.php:134
 msgid "View"
 msgstr ""
 
 #: ../includes/admin/editor.php:75 ../includes/admin/helpers.php:124
-#: ../includes/admin/list.php:312
+#: ../includes/admin/list.php:315
 msgid "Copy shortcode"
 msgstr ""
 
-#: ../includes/admin/editor.php:80 ../includes/admin/editor.php:465
-#: ../includes/admin/helpers.php:105 ../includes/admin/list.php:229
+#: ../includes/admin/editor.php:80 ../includes/admin/editor.php:470
+#: ../includes/admin/helpers.php:105 ../includes/admin/list.php:232
 #: ../includes/admin/results.php:140 ../includes/front.php:70
 msgid "Leading"
 msgstr ""
@@ -158,7 +158,7 @@ msgid "Then add the Pixvote block to a page."
 msgstr ""
 
 #: ../includes/admin/editor.php:121 ../includes/admin/list.php:139
-#: ../includes/admin/overview.php:101 ../includes/admin/overview.php:227
+#: ../includes/admin/overview.php:101 ../includes/admin/overview.php:229
 #: ../includes/admin/screens.php:120 ../includes/admin/settings.php:84
 msgid "New poll"
 msgstr ""
@@ -296,7 +296,7 @@ msgstr ""
 msgid "Your vote has been counted. Thank you for taking part!"
 msgstr ""
 
-#: ../includes/admin/editor.php:267 ../includes/admin/list.php:227
+#: ../includes/admin/editor.php:267 ../includes/admin/list.php:230
 msgid "Voting"
 msgstr ""
 
@@ -506,7 +506,7 @@ msgstr ""
 msgid "Use the Pixvote block in the editor, or paste this shortcode:"
 msgstr ""
 
-#: ../includes/admin/editor.php:410 ../includes/admin/list.php:230
+#: ../includes/admin/editor.php:410 ../includes/admin/list.php:233
 msgid "Shortcode"
 msgstr ""
 
@@ -526,47 +526,48 @@ msgstr ""
 msgid "Publish the poll to make it visible to visitors."
 msgstr ""
 
-#: ../includes/admin/editor.php:420
+#: ../includes/admin/editor.php:425
 msgid "Used on"
 msgstr ""
 
-#: ../includes/admin/editor.php:422
+#: ../includes/admin/editor.php:427
 msgid "This poll has not been added to any page yet."
 msgstr ""
 
-#: ../includes/admin/editor.php:428 ../includes/admin/editor.php:430
+#: ../includes/admin/editor.php:433 ../includes/admin/editor.php:435
 msgid "(no title)"
 msgstr ""
 
-#: ../includes/admin/editor.php:435
+#: ../includes/admin/editor.php:440
 msgid "not published"
 msgstr ""
 
 #. translators: %s: number of voters
-#: ../includes/admin/editor.php:455
+#: ../includes/admin/editor.php:460
 #, php-format
 msgid "%s voter"
 msgid_plural "%s voters"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/admin/editor.php:471 ../includes/admin/helpers.php:112
-#: ../includes/admin/list.php:299 ../includes/admin/overview.php:144
+#: ../includes/admin/editor.php:476 ../includes/admin/helpers.php:112
+#: ../includes/admin/list.php:302 ../includes/admin/overview.php:144
 #: ../includes/admin/results.php:186
 msgid "No votes yet."
 msgstr ""
 
 #. translators: %d: option number
-#: ../includes/admin/editor.php:538
+#: ../includes/admin/editor.php:553
 #, php-format
 msgid "Option %d"
 msgstr ""
 
-#: ../includes/admin/editor.php:592
+#: ../includes/admin/editor.php:647
 msgid "Add at least two options to see the preview."
 msgstr ""
 
-#: ../includes/admin/export.php:53 ../includes/admin/results.php:294
+#: ../includes/admin/export.php:53 ../includes/admin/list.php:176
+#: ../includes/admin/pro.php:122 ../includes/admin/results.php:294
 #: ../includes/admin/settings.php:213
 msgid "You are not allowed to do this."
 msgstr ""
@@ -662,27 +663,27 @@ msgstr[1] ""
 msgid "Overview"
 msgstr ""
 
-#: ../includes/admin/list.php:198
+#: ../includes/admin/list.php:201
 msgid "Cards"
 msgstr ""
 
-#: ../includes/admin/list.php:199
+#: ../includes/admin/list.php:202
 msgid "List"
 msgstr ""
 
-#: ../includes/admin/list.php:201
+#: ../includes/admin/list.php:204
 msgid "View mode"
 msgstr ""
 
-#: ../includes/admin/list.php:228
+#: ../includes/admin/list.php:231
 msgid "Voters"
 msgstr ""
 
-#: ../includes/admin/list.php:329
+#: ../includes/admin/list.php:332
 msgid "Poll saved."
 msgstr ""
 
-#: ../includes/admin/list.php:331
+#: ../includes/admin/list.php:334
 msgid ""
 "Poll published. Add it to a page with the Pixvote block or the shortcode."
 msgstr ""
@@ -748,21 +749,114 @@ msgstr ""
 msgid "%s in the 7 days before"
 msgstr ""
 
-#: ../includes/admin/overview.php:177
+#: ../includes/admin/overview.php:179
 msgid "Polls by voters"
 msgstr ""
 
-#: ../includes/admin/overview.php:200
+#: ../includes/admin/overview.php:202
 msgid "Latest polls"
 msgstr ""
 
 #. translators: %s: number of polls
-#: ../includes/admin/overview.php:204
+#: ../includes/admin/overview.php:206
 #, php-format
 msgid "See all %s poll"
 msgid_plural "See all %s polls"
 msgstr[0] ""
 msgstr[1] ""
+
+#: ../includes/admin/pro.php:45 ../includes/admin/pro.php:68
+#: ../includes/admin/pro.php:110
+msgid "Pixvote Pro"
+msgstr ""
+
+#: ../includes/admin/pro.php:46 ../includes/admin/pro.php:82
+#: ../includes/admin/pro.php:93 ../includes/admin/screens.php:116
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: ../includes/admin/pro.php:56
+msgid "Four more designs"
+msgstr ""
+
+#: ../includes/admin/pro.php:56
+msgid "Vivid, Minimal, Poster and List, next to Classic and Dark."
+msgstr ""
+
+#: ../includes/admin/pro.php:57
+msgid "Vote protection"
+msgstr ""
+
+#: ../includes/admin/pro.php:57
+msgid ""
+"Confirm votes by e-mail, open a poll to members only, or keep bots out with "
+"Cloudflare Turnstile."
+msgstr ""
+
+#: ../includes/admin/pro.php:58
+msgid "Ranked voting"
+msgstr ""
+
+#: ../includes/admin/pro.php:58
+msgid "Voters put their picks in order, and every place earns points."
+msgstr ""
+
+#: ../includes/admin/pro.php:59
+msgid "Polls in several languages"
+msgstr ""
+
+#: ../includes/admin/pro.php:59
+msgid ""
+"Write the texts of a poll in each language; all of them share the same votes."
+msgstr ""
+
+#: ../includes/admin/pro.php:60
+msgid "Warnings about suspicious voting"
+msgstr ""
+
+#: ../includes/admin/pro.php:60
+msgid ""
+"Get an e-mail when many votes come from one connection or one option "
+"suddenly takes off."
+msgstr ""
+
+#: ../includes/admin/pro.php:61
+msgid "Voters over time"
+msgstr ""
+
+#: ../includes/admin/pro.php:61
+msgid "A chart by day, week or month, for each poll and for all of them."
+msgstr ""
+
+#: ../includes/admin/pro.php:71
+msgid "Take your polls further with Pixvote Pro"
+msgstr ""
+
+#: ../includes/admin/pro.php:72
+msgid ""
+"Advanced tools for bigger polls, in a single upgrade. Everything you use "
+"today stays free."
+msgstr ""
+
+#: ../includes/admin/pro.php:83
+msgid ""
+"Yearly license. The button opens the checkout of our reseller Freemius in a "
+"new tab, where you see the price. Pro is a separate plugin that you install "
+"next to this one."
+msgstr ""
+
+#: ../includes/admin/pro.php:112
+msgid ""
+"More designs, vote protection, ranked voting and polls in several languages."
+msgstr ""
+
+#: ../includes/admin/pro.php:113
+msgid "See what Pro adds"
+msgstr ""
+
+#: ../includes/admin/pro.php:114
+msgid "Do not show again"
+msgstr ""
 
 #: ../includes/admin/results.php:72
 msgid "This poll could not be found."
@@ -861,11 +955,6 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: ../includes/admin/screens.php:116 ../includes/admin/screens.php:159
-#: ../includes/admin/screens.php:200
-msgid "Upgrade to Pro"
-msgstr ""
-
 #: ../includes/admin/screens.php:131
 msgid "Pixvote overview"
 msgstr ""
@@ -876,20 +965,6 @@ msgstr ""
 
 #: ../includes/admin/screens.php:149
 msgid "Pixvote settings"
-msgstr ""
-
-#: ../includes/admin/screens.php:158 ../includes/admin/screens.php:195
-msgid "Pixvote Pro"
-msgstr ""
-
-#: ../includes/admin/screens.php:198
-msgid "Take your polls further with Pixvote Pro"
-msgstr ""
-
-#: ../includes/admin/screens.php:199
-msgid ""
-"Advanced tools for bigger polls, in a single upgrade. Everything you use "
-"today stays free."
 msgstr ""
 
 #: ../includes/admin/settings.php:31

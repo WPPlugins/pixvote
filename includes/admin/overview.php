@@ -161,6 +161,8 @@ function pickpoll_page_overview() {
 			</div>
 		</div>
 
+		<?php pickpoll_pro_box(); ?>
+
 		<div class="pp-duo">
 			<?php
 			/**

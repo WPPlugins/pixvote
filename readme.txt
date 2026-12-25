@@ -4,7 +4,7 @@ Tags: poll, image poll, voting, contest, survey
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,10 @@ Typical uses:
 * **Made to be extended**: actions and filters let add-ons add styles, voting rules, settings and columns of the CSV file
 
 No account and no tracking are required. The only external service is YouTube, and only for polls where you add a video (see "External services").
+
+= Pixvote Pro =
+
+Everything described above is free and stays free. [Pixvote Pro](https://checkout.freemius.com/plugin/50844/plan/90181/) is a separate paid plugin for bigger polls: four more designs, votes confirmed by e-mail or open to members only, a bot check, ranked voting, polls in several languages and warnings about suspicious voting. The plugin links to it from its menu, from its row on the Plugins screen and from a box on the overview page that you can switch off for good.
 
 == Installation ==
 
@@ -159,5 +163,13 @@ The service is provided by Google: [Terms of Service](https://www.youtube.com/t/
 
 == Changelog ==
 
+= 1.0.1 =
+* New: a page that shows what the separate Pixvote Pro plugin adds, with a link in the menu and on the Plugins screen, and a box on the overview page that you can dismiss for good. All free features stay as they are.
+
 = 1.0.0 =
 * First release.
+
+== Upgrade Notice ==
+
+= 1.0.1 =
+Adds information about the optional Pixvote Pro plugin. All free features stay as they are.

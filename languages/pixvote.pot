@@ -1,0 +1,1424 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Pixvote package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Pixvote 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 12:27+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ../includes/admin/editor.php:15
+msgid "Options"
+msgstr ""
+
+#: ../includes/admin/editor.php:16 ../includes/admin/editor.php:214
+msgid "Live preview"
+msgstr ""
+
+#: ../includes/admin/editor.php:17
+msgid "Texts"
+msgstr ""
+
+#: ../includes/admin/editor.php:18
+msgid "Voting settings"
+msgstr ""
+
+#: ../includes/admin/editor.php:19
+msgid "Design"
+msgstr ""
+
+#: ../includes/admin/editor.php:22
+msgid "Add to a page"
+msgstr ""
+
+#: ../includes/admin/editor.php:23 ../includes/admin/editor.php:294
+#: ../includes/admin/helpers.php:117 ../includes/admin/list.php:321
+#: ../includes/admin/results.php:121 ../includes/admin/screens.php:142
+#: ../includes/admin/settings.php:153 ../includes/front.php:408
+#: ../includes/front.php:411
+msgid "Results"
+msgstr ""
+
+#. translators: %s: number of options
+#: ../includes/admin/editor.php:41 ../includes/admin/helpers.php:90
+#: ../includes/admin/list.php:294 ../includes/admin/results.php:101
+#: ../includes/admin/results.php:240
+#, php-format
+msgid "%s option"
+msgid_plural "%s options"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: round number
+#: ../includes/admin/editor.php:44 ../includes/admin/results.php:104
+#, php-format
+msgid "Round %d"
+msgstr ""
+
+#. translators: %s: date and time
+#: ../includes/admin/editor.php:50 ../includes/admin/results.php:110
+#, php-format
+msgid "Open until %s"
+msgstr ""
+
+#: ../includes/admin/editor.php:50 ../includes/admin/results.php:110
+#, php-format
+msgid "Ended on %s"
+msgstr ""
+
+#: ../includes/admin/editor.php:53
+msgid "Not on a page yet"
+msgstr ""
+
+#: ../includes/admin/editor.php:56 ../includes/admin/list.php:125
+#: ../includes/admin/overview.php:102 ../includes/admin/results.php:72
+#: ../includes/admin/results.php:116 ../includes/admin/screens.php:111
+msgid "All polls"
+msgstr ""
+
+#: ../includes/admin/editor.php:60
+msgid "Editing"
+msgstr ""
+
+#. translators: %d: poll ID
+#: ../includes/admin/editor.php:64 ../includes/admin/helpers.php:69
+#: ../includes/admin/overview.php:66 ../includes/admin/overview.php:183
+#: ../includes/admin/results.php:86 ../includes/front.php:140
+#, php-format
+msgid "Poll #%d"
+msgstr ""
+
+#: ../includes/admin/editor.php:68 ../includes/admin/helpers.php:84
+#: ../includes/admin/overview.php:98 ../includes/admin/overview.php:115
+#: ../includes/admin/results.php:128 ../includes/front.php:74
+msgid "voter"
+msgid_plural "voters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/editor.php:71 ../includes/admin/editor.php:473
+#: ../includes/admin/list.php:292
+msgid "See the results"
+msgstr ""
+
+#: ../includes/admin/editor.php:73 ../includes/admin/editor.php:433
+#: ../includes/admin/helpers.php:122 ../includes/admin/results.php:134
+msgid "View"
+msgstr ""
+
+#: ../includes/admin/editor.php:75 ../includes/admin/helpers.php:124
+#: ../includes/admin/list.php:312
+msgid "Copy shortcode"
+msgstr ""
+
+#: ../includes/admin/editor.php:80 ../includes/admin/editor.php:465
+#: ../includes/admin/helpers.php:105 ../includes/admin/list.php:229
+#: ../includes/admin/results.php:140 ../includes/front.php:70
+msgid "Leading"
+msgstr ""
+
+#: ../includes/admin/editor.php:80 ../includes/admin/results.php:140
+#: ../includes/front.php:71
+msgid "Winner"
+msgstr ""
+
+#: ../includes/admin/editor.php:114
+msgid "Name your poll"
+msgstr ""
+
+#: ../includes/admin/editor.php:114
+msgid "The title visitors see at the top."
+msgstr ""
+
+#: ../includes/admin/editor.php:115
+msgid "Add the options"
+msgstr ""
+
+#: ../includes/admin/editor.php:115
+msgid "At least two options to choose from."
+msgstr ""
+
+#: ../includes/admin/editor.php:116
+msgid "Publish and place it"
+msgstr ""
+
+#: ../includes/admin/editor.php:116
+msgid "Then add the Pixvote block to a page."
+msgstr ""
+
+#: ../includes/admin/editor.php:121 ../includes/admin/list.php:139
+#: ../includes/admin/overview.php:101 ../includes/admin/overview.php:227
+#: ../includes/admin/screens.php:120 ../includes/admin/settings.php:84
+msgid "New poll"
+msgstr ""
+
+#: ../includes/admin/editor.php:122
+msgid "Let your visitors choose"
+msgstr ""
+
+#: ../includes/admin/editor.php:123
+msgid ""
+"Three short steps and your poll is ready. The preview below shows it exactly "
+"as visitors will see it."
+msgstr ""
+
+#: ../includes/admin/editor.php:125
+msgid "Steps completed"
+msgstr ""
+
+#: ../includes/admin/editor.php:160
+msgid "Drag to reorder"
+msgstr ""
+
+#: ../includes/admin/editor.php:168
+msgid "Option name (e.g. Logo 1)"
+msgstr ""
+
+#: ../includes/admin/editor.php:170
+msgid "Choose image"
+msgstr ""
+
+#: ../includes/admin/editor.php:171
+msgid "No image"
+msgstr ""
+
+#: ../includes/admin/editor.php:172
+msgid "Remove"
+msgstr ""
+
+#: ../includes/admin/editor.php:188
+msgid ""
+"Add the options visitors can choose from. Images are optional: leave them "
+"all out and the poll becomes a written list. Drag the rows to change their "
+"order."
+msgstr ""
+
+#: ../includes/admin/editor.php:195
+msgid "Add option"
+msgstr ""
+
+#: ../includes/admin/editor.php:202
+msgid ""
+"This is what visitors will see. It updates as you type; you can try voting "
+"here without saving anything."
+msgstr ""
+
+#: ../includes/admin/editor.php:203
+msgid "Preview size"
+msgstr ""
+
+#: ../includes/admin/editor.php:204
+msgid "Desktop"
+msgstr ""
+
+#: ../includes/admin/editor.php:205
+msgid "Phone"
+msgstr ""
+
+#: ../includes/admin/editor.php:210
+msgid "Your poll will appear here"
+msgstr ""
+
+#: ../includes/admin/editor.php:211
+msgid "Add at least two options and the preview shows up by itself."
+msgstr ""
+
+#: ../includes/admin/editor.php:222
+msgid ""
+"Everything here is optional. Empty fields are simply not shown, or fall back "
+"to a sensible default."
+msgstr ""
+
+#: ../includes/admin/editor.php:225
+msgid "Small label"
+msgstr ""
+
+#: ../includes/admin/editor.php:228
+msgid "A short tag shown above the title, e.g. \"Anniversary 2027\"."
+msgstr ""
+
+#: ../includes/admin/editor.php:232
+msgid "Introduction"
+msgstr ""
+
+#: ../includes/admin/editor.php:236
+msgid "YouTube video"
+msgstr ""
+
+#: ../includes/admin/editor.php:239
+msgid ""
+"Shown under the introduction. The video only loads when a visitor presses "
+"play."
+msgstr ""
+
+#: ../includes/admin/editor.php:243
+msgid "Voting heading"
+msgstr ""
+
+#: ../includes/admin/editor.php:244 ../includes/front.php:267
+msgid "Make your choice"
+msgstr ""
+
+#: ../includes/admin/editor.php:247
+msgid "Voting hint"
+msgstr ""
+
+#: ../includes/admin/editor.php:248 ../includes/front.php:294
+msgid ""
+"Tap the option you like, then submit your vote. Use the magnifier for a "
+"closer look."
+msgstr ""
+
+#: ../includes/admin/editor.php:251
+msgid "Button text"
+msgstr ""
+
+#: ../includes/admin/editor.php:252 ../includes/front.php:268
+msgid "Submit my vote"
+msgstr ""
+
+#: ../includes/admin/editor.php:255
+msgid "Thank-you message"
+msgstr ""
+
+#: ../includes/admin/editor.php:256 ../includes/front.php:269
+msgid "Your vote has been counted. Thank you for taking part!"
+msgstr ""
+
+#: ../includes/admin/editor.php:267 ../includes/admin/list.php:227
+msgid "Voting"
+msgstr ""
+
+#: ../includes/admin/editor.php:270 ../includes/admin/helpers.php:34
+#: ../includes/admin/list.php:59 ../includes/admin/list.php:118
+msgid "Open"
+msgstr ""
+
+#: ../includes/admin/editor.php:271 ../includes/admin/helpers.php:36
+#: ../includes/admin/list.php:60 ../includes/admin/list.php:119
+msgid "Closed"
+msgstr ""
+
+#: ../includes/admin/editor.php:276
+msgid "End date"
+msgstr ""
+
+#. translators: %s: timezone name, e.g. Europe/Istanbul
+#: ../includes/admin/editor.php:281
+#, php-format
+msgid "Optional. Voting closes automatically at this time (%s)."
+msgstr ""
+
+#: ../includes/admin/editor.php:287
+msgid "Options per voter"
+msgstr ""
+
+#: ../includes/admin/editor.php:289
+msgid ""
+"1 = visitors pick a single option. A higher number lets them pick several, "
+"e.g. their top 3."
+msgstr ""
+
+#: ../includes/admin/editor.php:297 ../includes/admin/settings.php:157
+msgid "Visible"
+msgstr ""
+
+#: ../includes/admin/editor.php:297 ../includes/admin/settings.php:157
+msgid "Show to visitors right after they vote"
+msgstr ""
+
+#: ../includes/admin/editor.php:298 ../includes/admin/settings.php:158
+msgid "Hidden"
+msgstr ""
+
+#: ../includes/admin/editor.php:298 ../includes/admin/settings.php:158
+msgid "Keep hidden (admin only)"
+msgstr ""
+
+#: ../includes/admin/editor.php:303 ../includes/admin/settings.php:162
+msgid "Order of results"
+msgstr ""
+
+#: ../includes/admin/editor.php:306 ../includes/admin/settings.php:165
+msgid "My order"
+msgstr ""
+
+#: ../includes/admin/editor.php:306 ../includes/admin/settings.php:165
+msgid "In the order I added the options"
+msgstr ""
+
+#: ../includes/admin/editor.php:307 ../includes/admin/results.php:236
+#: ../includes/admin/results.php:244 ../includes/admin/results.php:245
+#: ../includes/admin/settings.php:166
+msgid "Ranking"
+msgstr ""
+
+#: ../includes/admin/editor.php:307 ../includes/admin/settings.php:166
+msgid "Most votes first, with place numbers"
+msgstr ""
+
+#: ../includes/admin/editor.php:314
+msgid "Sharing and limits"
+msgstr ""
+
+#: ../includes/admin/editor.php:315 ../includes/admin/settings.php:179
+msgid "Share buttons"
+msgstr ""
+
+#: ../includes/admin/editor.php:315 ../includes/admin/settings.php:179
+msgid ""
+"After voting, visitors can invite others through WhatsApp, X, Facebook, "
+"Instagram or a copied link."
+msgstr ""
+
+#: ../includes/admin/editor.php:318
+msgid "Votes per network connection"
+msgstr ""
+
+#: ../includes/admin/editor.php:320
+msgid ""
+"0 = no limit (recommended). Each browser can vote only once anyway. A limit "
+"also blocks people who share a connection, such as an office or campus Wi-Fi."
+msgstr ""
+
+#: ../includes/admin/editor.php:341 ../includes/admin/settings.php:104
+msgid "Style"
+msgstr ""
+
+#: ../includes/admin/editor.php:345 ../includes/admin/settings.php:108
+msgid "Accent color"
+msgstr ""
+
+#: ../includes/admin/editor.php:351 ../includes/admin/settings.php:115
+msgid "Layout"
+msgstr ""
+
+#: ../includes/admin/editor.php:352
+msgid ""
+"This poll has no images, so it is shown as a written list. Column, shape and "
+"image settings apply once an option has an image."
+msgstr ""
+
+#: ../includes/admin/editor.php:354 ../includes/admin/settings.php:118
+msgid "Columns"
+msgstr ""
+
+#: ../includes/admin/editor.php:356
+msgid ""
+"Kept wherever there is room. In very narrow areas the number drops, and on "
+"phones the options are stacked."
+msgstr ""
+
+#: ../includes/admin/editor.php:360 ../includes/admin/settings.php:122
+msgid "Card shape"
+msgstr ""
+
+#: ../includes/admin/editor.php:363 ../includes/admin/settings.php:125
+msgid "Wide"
+msgstr ""
+
+#: ../includes/admin/editor.php:364 ../includes/admin/settings.php:126
+msgid "Square"
+msgstr ""
+
+#: ../includes/admin/editor.php:365 ../includes/admin/settings.php:127
+msgid "Tall"
+msgstr ""
+
+#: ../includes/admin/editor.php:368
+msgid ""
+"Pick the shape closest to your images: wide for photos, tall for posters and "
+"book covers."
+msgstr ""
+
+#: ../includes/admin/editor.php:372 ../includes/admin/settings.php:132
+msgid "Image display"
+msgstr ""
+
+#: ../includes/admin/editor.php:375 ../includes/admin/settings.php:135
+msgid "Fill"
+msgstr ""
+
+#: ../includes/admin/editor.php:375 ../includes/admin/settings.php:135
+msgid "Covers the whole card; edges that do not fit are cut off"
+msgstr ""
+
+#: ../includes/admin/editor.php:376 ../includes/admin/settings.php:136
+msgid "Fit"
+msgstr ""
+
+#: ../includes/admin/editor.php:376 ../includes/admin/settings.php:136
+msgid "Shows the whole image; empty space may remain around it"
+msgstr ""
+
+#: ../includes/admin/editor.php:382 ../includes/admin/settings.php:141
+msgid "Thank-you box"
+msgstr ""
+
+#: ../includes/admin/editor.php:385 ../includes/admin/settings.php:144
+msgid "Bold"
+msgstr ""
+
+#: ../includes/admin/editor.php:385 ../includes/admin/settings.php:144
+msgid "A colourful green box with a lively tick"
+msgstr ""
+
+#: ../includes/admin/editor.php:386 ../includes/admin/settings.php:145
+msgid "Soft"
+msgstr ""
+
+#: ../includes/admin/editor.php:386 ../includes/admin/settings.php:145
+msgid "A calm, pale box that blends into the page"
+msgstr ""
+
+#: ../includes/admin/editor.php:389 ../includes/admin/settings.php:148
+msgid "The box visitors see right after voting."
+msgstr ""
+
+#: ../includes/admin/editor.php:394 ../includes/admin/settings.php:173
+msgid "Extras"
+msgstr ""
+
+#: ../includes/admin/editor.php:396 ../includes/admin/settings.php:176
+msgid "Show the poll title"
+msgstr ""
+
+#: ../includes/admin/editor.php:397 ../includes/admin/settings.php:177
+msgid "Countdown to the end date"
+msgstr ""
+
+#: ../includes/admin/editor.php:398 ../includes/admin/settings.php:178
+msgid "Confetti after voting"
+msgstr ""
+
+#: ../includes/admin/editor.php:408
+msgid "Use the Pixvote block in the editor, or paste this shortcode:"
+msgstr ""
+
+#: ../includes/admin/editor.php:410 ../includes/admin/list.php:230
+msgid "Shortcode"
+msgstr ""
+
+#: ../includes/admin/editor.php:411
+msgid "Copy"
+msgstr ""
+
+#: ../includes/admin/editor.php:413
+msgid "Copy shortcode without the title"
+msgstr ""
+
+#: ../includes/admin/editor.php:414
+msgid "Hides the title, introduction and video; only the options are shown."
+msgstr ""
+
+#: ../includes/admin/editor.php:416
+msgid "Publish the poll to make it visible to visitors."
+msgstr ""
+
+#: ../includes/admin/editor.php:420
+msgid "Used on"
+msgstr ""
+
+#: ../includes/admin/editor.php:422
+msgid "This poll has not been added to any page yet."
+msgstr ""
+
+#: ../includes/admin/editor.php:428 ../includes/admin/editor.php:430
+msgid "(no title)"
+msgstr ""
+
+#: ../includes/admin/editor.php:435
+msgid "not published"
+msgstr ""
+
+#. translators: %s: number of voters
+#: ../includes/admin/editor.php:455
+#, php-format
+msgid "%s voter"
+msgid_plural "%s voters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/editor.php:471 ../includes/admin/helpers.php:112
+#: ../includes/admin/list.php:299 ../includes/admin/overview.php:144
+#: ../includes/admin/results.php:186
+msgid "No votes yet."
+msgstr ""
+
+#. translators: %d: option number
+#: ../includes/admin/editor.php:538
+#, php-format
+msgid "Option %d"
+msgstr ""
+
+#: ../includes/admin/editor.php:592
+msgid "Add at least two options to see the preview."
+msgstr ""
+
+#: ../includes/admin/export.php:53 ../includes/admin/results.php:294
+#: ../includes/admin/settings.php:213
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: ../includes/admin/export.php:74 ../includes/admin/settings.php:352
+msgid "Round"
+msgstr ""
+
+#: ../includes/admin/export.php:75 ../includes/admin/settings.php:353
+msgid "Date"
+msgstr ""
+
+#: ../includes/admin/export.php:76 ../includes/admin/settings.php:354
+msgid "Option"
+msgstr ""
+
+#: ../includes/admin/export.php:77 ../includes/admin/settings.php:355
+msgid "Option ID"
+msgstr ""
+
+#: ../includes/admin/export.php:78 ../includes/admin/settings.php:356
+msgid "Voter no."
+msgstr ""
+
+#: ../includes/admin/export.php:79 ../includes/admin/settings.php:357
+msgid "Connection no."
+msgstr ""
+
+#: ../includes/admin/export.php:80 ../includes/admin/settings.php:358
+msgid "Browser"
+msgstr ""
+
+#: ../includes/admin/export.php:140
+msgid "(removed)"
+msgstr ""
+
+#: ../includes/admin/fields.php:53
+msgid "Decrease"
+msgstr ""
+
+#: ../includes/admin/fields.php:55
+msgid "Increase"
+msgstr ""
+
+#: ../includes/admin/helpers.php:31
+msgid "Not published"
+msgstr ""
+
+#: ../includes/admin/helpers.php:36
+msgid "Ended"
+msgstr ""
+
+#: ../includes/admin/helpers.php:118 ../includes/admin/results.php:132
+msgid "Edit"
+msgstr ""
+
+#: ../includes/admin/helpers.php:126
+msgid "Move to Trash"
+msgstr ""
+
+#: ../includes/admin/list.php:58
+msgid "All"
+msgstr ""
+
+#: ../includes/admin/list.php:61 ../includes/admin/list.php:120
+msgid "Draft"
+msgstr ""
+
+#: ../includes/admin/list.php:125
+msgid "Trash"
+msgstr ""
+
+#: ../includes/admin/list.php:126
+msgid "Your polls"
+msgstr ""
+
+#: ../includes/admin/list.php:131
+msgid "poll"
+msgid_plural "polls"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of voters
+#: ../includes/admin/list.php:133
+#, php-format
+msgid "%s voter in total"
+msgid_plural "%s voters in total"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/list.php:141 ../includes/admin/overview.php:93
+#: ../includes/admin/screens.php:110 ../includes/admin/screens.php:132
+msgid "Overview"
+msgstr ""
+
+#: ../includes/admin/list.php:198
+msgid "Cards"
+msgstr ""
+
+#: ../includes/admin/list.php:199
+msgid "List"
+msgstr ""
+
+#: ../includes/admin/list.php:201
+msgid "View mode"
+msgstr ""
+
+#: ../includes/admin/list.php:228
+msgid "Voters"
+msgstr ""
+
+#: ../includes/admin/list.php:329
+msgid "Poll saved."
+msgstr ""
+
+#: ../includes/admin/list.php:331
+msgid ""
+"Poll published. Add it to a page with the Pixvote block or the shortcode."
+msgstr ""
+
+#. translators: %s: number of polls
+#: ../includes/admin/overview.php:70
+#, php-format
+msgid "%s poll"
+msgid_plural "%s polls"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of polls open for voting
+#: ../includes/admin/overview.php:72 ../includes/admin/overview.php:130
+#, php-format
+msgid "%s open for voting"
+msgid_plural "%s open for voting"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/overview.php:81
+msgid "Create your first image poll"
+msgstr ""
+
+#: ../includes/admin/overview.php:82
+msgid ""
+"Upload a few images, publish, and drop the poll into any page. Visitors pick "
+"their favourite with one tap."
+msgstr ""
+
+#: ../includes/admin/overview.php:83 ../includes/front.php:152
+msgid "Create a poll"
+msgstr ""
+
+#: ../includes/admin/overview.php:94
+msgid "All your polls at a glance"
+msgstr ""
+
+#: ../includes/admin/overview.php:107
+msgid "Most voted poll"
+msgstr ""
+
+#: ../includes/admin/overview.php:125 ../includes/admin/settings.php:322
+#: ../includes/data.php:95
+msgid "Polls"
+msgstr ""
+
+#: ../includes/admin/overview.php:136 ../includes/admin/results.php:162
+msgid "Today"
+msgstr ""
+
+#: ../includes/admin/overview.php:142 ../includes/admin/results.php:184
+msgid "Busiest day"
+msgstr ""
+
+#: ../includes/admin/overview.php:148 ../includes/admin/results.php:168
+msgid "Last 7 days"
+msgstr ""
+
+#. translators: %s: number of voters in the seven days before
+#: ../includes/admin/overview.php:158 ../includes/admin/results.php:178
+#, php-format
+msgid "%s in the 7 days before"
+msgstr ""
+
+#: ../includes/admin/overview.php:177
+msgid "Polls by voters"
+msgstr ""
+
+#: ../includes/admin/overview.php:200
+msgid "Latest polls"
+msgstr ""
+
+#. translators: %s: number of polls
+#: ../includes/admin/overview.php:204
+#, php-format
+msgid "See all %s poll"
+msgid_plural "See all %s polls"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/results.php:72
+msgid "This poll could not be found."
+msgstr ""
+
+#: ../includes/admin/results.php:131
+msgid "Download CSV"
+msgstr ""
+
+#: ../includes/admin/results.php:190
+msgid "Lead"
+msgstr ""
+
+#: ../includes/admin/results.php:192
+msgid "points between first and second"
+msgstr ""
+
+#: ../includes/admin/results.php:192
+msgid "votes between first and second"
+msgstr ""
+
+#: ../includes/admin/results.php:199
+msgid "Top three"
+msgstr ""
+
+#: ../includes/admin/results.php:254
+msgid "Add some options to start collecting votes."
+msgstr ""
+
+#: ../includes/admin/results.php:258
+msgid ""
+"This poll is counted in points, so the percentages show each option's share "
+"of all points."
+msgstr ""
+
+#: ../includes/admin/results.php:260
+msgid ""
+"Visitors can pick several options, so the percentages show the share of "
+"voters who picked each one and can add up to more than 100."
+msgstr ""
+
+#: ../includes/admin/results.php:277
+msgid "Start a new round"
+msgstr ""
+
+#: ../includes/admin/results.php:278
+msgid ""
+"Sets every count back to zero and lets everyone vote again. Earlier votes "
+"are not deleted: they stay in the CSV export."
+msgstr ""
+
+#: ../includes/admin/results.php:280
+msgid "Reset votes"
+msgstr ""
+
+#: ../includes/admin/results.php:304
+msgid "Votes were reset. A new round has started and everyone can vote again."
+msgstr ""
+
+#: ../includes/admin/screens.php:66
+msgid "Choose an image"
+msgstr ""
+
+#: ../includes/admin/screens.php:67
+msgid "Use this image"
+msgstr ""
+
+#: ../includes/admin/screens.php:68
+msgid "A poll needs at least two options."
+msgstr ""
+
+#: ../includes/admin/screens.php:69
+msgid "All settings on this page go back to the original values. Continue?"
+msgstr ""
+
+#: ../includes/admin/screens.php:70
+msgid ""
+"All votes will be reset and everyone will be able to vote again. Earlier "
+"votes stay in the CSV export. Continue?"
+msgstr ""
+
+#: ../includes/admin/screens.php:71
+msgid "Copied"
+msgstr ""
+
+#: ../includes/admin/screens.php:72
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: ../includes/admin/screens.php:107
+msgid "Image polls"
+msgstr ""
+
+#: ../includes/admin/screens.php:113 ../includes/admin/screens.php:150
+#: ../includes/admin/settings.php:60 ../includes/admin/settings.php:69
+msgid "Settings"
+msgstr ""
+
+#: ../includes/admin/screens.php:116 ../includes/admin/screens.php:159
+#: ../includes/admin/screens.php:200
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: ../includes/admin/screens.php:131
+msgid "Pixvote overview"
+msgstr ""
+
+#: ../includes/admin/screens.php:141
+msgid "Poll results"
+msgstr ""
+
+#: ../includes/admin/screens.php:149
+msgid "Pixvote settings"
+msgstr ""
+
+#: ../includes/admin/screens.php:158 ../includes/admin/screens.php:195
+msgid "Pixvote Pro"
+msgstr ""
+
+#: ../includes/admin/screens.php:198
+msgid "Take your polls further with Pixvote Pro"
+msgstr ""
+
+#: ../includes/admin/screens.php:199
+msgid ""
+"Advanced tools for bigger polls, in a single upgrade. Everything you use "
+"today stays free."
+msgstr ""
+
+#: ../includes/admin/settings.php:31
+msgid "Settings saved. New polls will start with these choices."
+msgstr ""
+
+#: ../includes/admin/settings.php:33
+msgid "The original settings are back."
+msgstr ""
+
+#: ../includes/admin/settings.php:49
+msgid "New polls"
+msgstr ""
+
+#: ../includes/admin/settings.php:56
+msgid "More settings"
+msgstr ""
+
+#: ../includes/admin/settings.php:58
+msgid "Good to know"
+msgstr ""
+
+#: ../includes/admin/settings.php:70
+msgid "How should a new poll start?"
+msgstr ""
+
+#: ../includes/admin/settings.php:71
+msgid ""
+"Choose your look once. Every new poll opens with these choices already made, "
+"and you can still change them poll by poll. Polls you already created stay "
+"as they are."
+msgstr ""
+
+#. translators: %s: number of settings
+#: ../includes/admin/settings.php:76
+#, php-format
+msgid "%s setting differs from the original"
+msgid_plural "%s settings differ from the original"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/admin/settings.php:78
+msgid "You are using the original settings."
+msgstr ""
+
+#: ../includes/admin/settings.php:83 ../includes/admin/settings.php:203
+msgid "Save settings"
+msgstr ""
+
+#: ../includes/admin/settings.php:89
+msgid "Preview"
+msgstr ""
+
+#: ../includes/admin/settings.php:105
+msgid "The overall look of the poll on your pages."
+msgstr ""
+
+#: ../includes/admin/settings.php:110
+msgid ""
+"Used for buttons, the selected option and the result bars. Your brand color "
+"works well here."
+msgstr ""
+
+#: ../includes/admin/settings.php:116
+msgid "How the options are arranged."
+msgstr ""
+
+#: ../includes/admin/settings.php:154
+msgid "What visitors see after they vote."
+msgstr ""
+
+#: ../includes/admin/settings.php:174
+msgid "Small touches you can switch on or off."
+msgstr ""
+
+#: ../includes/admin/settings.php:204
+msgid "Restore the original settings"
+msgstr ""
+
+#: ../includes/admin/settings.php:274
+msgid "Language"
+msgstr ""
+
+#: ../includes/admin/settings.php:275
+msgid "Pixvote has no language setting of its own: it follows WordPress."
+msgstr ""
+
+#: ../includes/admin/settings.php:278
+msgid "Visitors see the polls in"
+msgstr ""
+
+#: ../includes/admin/settings.php:280
+msgid "Change the site language"
+msgstr ""
+
+#: ../includes/admin/settings.php:283
+msgid "You see these screens in"
+msgstr ""
+
+#: ../includes/admin/settings.php:285
+msgid "Change your own language"
+msgstr ""
+
+#: ../includes/admin/settings.php:289
+msgid "Available languages:"
+msgstr ""
+
+#: ../includes/admin/settings.php:294
+msgid ""
+"In any other language Pixvote shows English. The texts you write yourself "
+"(titles, options, button and thank-you texts) are not translated: they stay "
+"as you typed them."
+msgstr ""
+
+#: ../includes/admin/settings.php:307
+msgid ""
+"When you vote in a poll on this site, we store the option you chose and the "
+"date and time of your vote."
+msgstr ""
+
+#: ../includes/admin/settings.php:308
+msgid ""
+"To make sure everyone votes only once, a cookie is saved in your browser "
+"when you vote. It holds a random code, says nothing about who you are, and "
+"stays for up to two years. Your browser also remembers on its own that you "
+"have voted."
+msgstr ""
+
+#: ../includes/admin/settings.php:309
+msgid ""
+"Your IP address is not stored. Only a one-way code derived from it is kept "
+"with the vote, so that repeated voting from one connection can be noticed; "
+"the address cannot be read back from this code. The technical name of your "
+"browser is stored as well."
+msgstr ""
+
+#: ../includes/admin/settings.php:310
+msgid ""
+"Votes are not linked to your name and are not passed on to third parties."
+msgstr ""
+
+#: ../includes/admin/settings.php:311
+msgid ""
+"If a poll shows a video, its preview picture is loaded from YouTube when the "
+"page opens, and the video itself when you press play. YouTube then receives "
+"your IP address, and its privacy policy applies."
+msgstr ""
+
+#: ../includes/admin/settings.php:325
+msgid "Privacy text"
+msgstr ""
+
+#: ../includes/admin/settings.php:326
+msgid ""
+"A ready-made text for the privacy policy of your site. It is written from "
+"your current settings: it says exactly what Pixvote stores about a voter. "
+"Copy it and paste it into your privacy policy page."
+msgstr ""
+
+#: ../includes/admin/settings.php:329
+msgid "Copy the text"
+msgstr ""
+
+#: ../includes/admin/settings.php:331
+msgid "Open the privacy settings of WordPress"
+msgstr ""
+
+#: ../includes/admin/settings.php:334
+msgid ""
+"When you change a setting that affects what is stored, this text changes "
+"with it: copy it again. It is a suggestion, not legal advice; have it "
+"checked by whoever is responsible for the legal texts of your site."
+msgstr ""
+
+#: ../includes/admin/settings.php:352
+msgid ""
+"Which voting round the vote belongs to. Every time you press \"Reset votes\" "
+"a new round starts: the counts go back to zero, but the earlier votes stay "
+"in this file. Only the highest round number counts in the results you see."
+msgstr ""
+
+#: ../includes/admin/settings.php:353
+msgid "The day and time of the vote, in your site's time zone."
+msgstr ""
+
+#: ../includes/admin/settings.php:354
+msgid "The option that was chosen, by its current name."
+msgstr ""
+
+#: ../includes/admin/settings.php:355
+msgid ""
+"The option's fixed internal name. It stays the same when you rename the "
+"option."
+msgstr ""
+
+#: ../includes/admin/settings.php:356
+msgid ""
+"A running number for each voter. Rows with the same number come from one "
+"person who picked several options. It is not a personal identity: Pixvote "
+"does not know who the voter is."
+msgstr ""
+
+#: ../includes/admin/settings.php:357
+msgid ""
+"A running number for each network connection. Voters with the same number "
+"voted from the same connection, such as one home, office or school network. "
+"Many voters on one number can be a sign of repeated voting."
+msgstr ""
+
+#: ../includes/admin/settings.php:358
+msgid "The technical signature of the browser the vote was cast with."
+msgstr ""
+
+#: ../includes/admin/settings.php:371
+msgid "The CSV file"
+msgstr ""
+
+#: ../includes/admin/settings.php:372
+msgid ""
+"On a poll's results page you can download every vote as a CSV file and open "
+"it in Excel or Google Sheets. One row is one chosen option. This is what its "
+"columns mean."
+msgstr ""
+
+#: ../includes/data.php:18
+msgid "Classic"
+msgstr ""
+
+#: ../includes/data.php:19
+msgid "Dark"
+msgstr ""
+
+#: ../includes/data.php:96 ../includes/front.php:149
+msgid "Poll"
+msgstr ""
+
+#: ../includes/data.php:97 ../includes/front.php:104 ../includes/front.php:147
+msgid "Pixvote"
+msgstr ""
+
+#: ../includes/data.php:98
+msgid "All Polls"
+msgstr ""
+
+#: ../includes/data.php:99
+msgid "Add New"
+msgstr ""
+
+#: ../includes/data.php:100
+msgid "Add New Poll"
+msgstr ""
+
+#: ../includes/data.php:101
+msgid "Edit Poll"
+msgstr ""
+
+#: ../includes/data.php:102
+msgid "New Poll"
+msgstr ""
+
+#: ../includes/data.php:103
+msgid "Search Polls"
+msgstr ""
+
+#: ../includes/data.php:104
+msgid "No polls yet. Create your first one!"
+msgstr ""
+
+#: ../includes/data.php:105
+msgid "No polls found in Trash."
+msgstr ""
+
+#: ../includes/data.php:314 ../includes/data.php:355 ../includes/front.php:34
+msgid "Voting is closed at the moment."
+msgstr ""
+
+#: ../includes/data.php:320
+msgid "Please pick one of the options."
+msgstr ""
+
+#. translators: %d: maximum number of options a visitor may pick
+#: ../includes/data.php:328
+#, php-format
+msgid "You can pick only %d option."
+msgid_plural "You can pick up to %d options."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/data.php:333
+msgid "You have already voted in this poll."
+msgstr ""
+
+#: ../includes/data.php:337
+msgid "The vote limit for this network connection has been reached."
+msgstr ""
+
+#: ../includes/data.php:403 ../includes/front.php:576
+msgid "Your vote could not be saved. Please try again."
+msgstr ""
+
+#. translators: %s: internal ID of a removed poll option
+#: ../includes/data.php:465
+#, php-format
+msgid "%s (removed option)"
+msgstr ""
+
+#. translators: %s: number of points
+#: ../includes/data.php:495
+#, php-format
+msgid "%s point behind the leader"
+msgid_plural "%s points behind the leader"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of votes
+#: ../includes/data.php:497
+#, php-format
+msgid "%s vote behind the leader"
+msgid_plural "%s votes behind the leader"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of points
+#: ../includes/data.php:500 ../includes/front.php:46
+#, php-format
+msgid "%s point"
+msgid_plural "%s points"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of votes
+#: ../includes/data.php:502 ../includes/front.php:40
+#, php-format
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/front.php:35
+msgid "Voting has ended. Thank you for taking part!"
+msgstr ""
+
+#: ../includes/front.php:36
+msgid "Could not connect. Please check your internet connection and try again."
+msgstr ""
+
+#. translators: %s: number of people who voted
+#: ../includes/front.php:52
+#, php-format
+msgid "%s person has voted so far."
+msgid_plural "%s people have voted so far."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/front.php:55
+msgid "Choose this one"
+msgstr ""
+
+#: ../includes/front.php:56
+msgid "Selected ✓"
+msgstr ""
+
+#: ../includes/front.php:57
+msgid "Remove from selection"
+msgstr ""
+
+#. translators: 1: number of options picked, 2: maximum allowed
+#: ../includes/front.php:59
+#, php-format
+msgid "%1$s of %2$s selected"
+msgstr ""
+
+#. translators: %s: maximum number of options
+#: ../includes/front.php:63
+#, php-format
+msgid "You can pick up to %s option. Remove one to choose another."
+msgid_plural "You can pick up to %s options. Remove one to choose another."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../includes/front.php:66
+msgid "Video"
+msgstr ""
+
+#: ../includes/front.php:67
+msgid "Link copied"
+msgstr ""
+
+#: ../includes/front.php:68
+msgid "Link copied. Paste it on Instagram"
+msgstr ""
+
+#: ../includes/front.php:69
+msgid "This is a preview. Votes are not saved here."
+msgstr ""
+
+#: ../includes/front.php:77 ../includes/front.php:448
+msgid "Your vote"
+msgstr ""
+
+#: ../includes/front.php:105
+msgid "Show an image poll and let visitors vote."
+msgstr ""
+
+#: ../includes/front.php:148
+msgid "Select a poll"
+msgstr ""
+
+#: ../includes/front.php:150
+msgid "Show title, introduction and video"
+msgstr ""
+
+#: ../includes/front.php:151
+msgid "You have no polls yet."
+msgstr ""
+
+#: ../includes/front.php:226
+msgid ""
+"Pixvote: no poll selected. Choose a poll in the block settings or add an id "
+"to the shortcode."
+msgstr ""
+
+#: ../includes/front.php:230
+msgid "Pixvote: this poll no longer exists."
+msgstr ""
+
+#: ../includes/front.php:236
+msgid "Pixvote: add at least two options to this poll."
+msgstr ""
+
+#. translators: %d: maximum number of options a visitor may pick
+#: ../includes/front.php:288
+#, php-format
+msgid ""
+"Tap the options you like (up to %d), then submit your vote. Use the "
+"magnifier for a closer look."
+msgstr ""
+
+#. translators: %d: maximum number of options a visitor may pick
+#: ../includes/front.php:291
+#, php-format
+msgid "Tap the options you like (up to %d), then submit your vote."
+msgstr ""
+
+#: ../includes/front.php:295
+msgid "Tap the option you like, then submit your vote."
+msgstr ""
+
+#: ../includes/front.php:326
+msgid ""
+"This poll is not published yet. Only you can see it, and voting is disabled."
+msgstr ""
+
+#: ../includes/front.php:342
+msgid "Play video"
+msgstr ""
+
+#. translators: %s: date and time voting closes
+#: ../includes/front.php:362
+#, php-format
+msgid "Voting is open until %s."
+msgstr ""
+
+#: ../includes/front.php:372
+msgid "Time left to vote"
+msgstr ""
+
+#: ../includes/front.php:373
+msgid "Time left"
+msgstr ""
+
+#: ../includes/front.php:375
+msgid "days"
+msgstr ""
+
+#: ../includes/front.php:376
+msgid "hours"
+msgstr ""
+
+#: ../includes/front.php:377
+msgid "min"
+msgstr ""
+
+#: ../includes/front.php:378
+msgid "sec"
+msgstr ""
+
+#: ../includes/front.php:389
+msgid "Thank you!"
+msgstr ""
+
+#: ../includes/front.php:394
+msgid "Invite others to vote"
+msgstr ""
+
+#: ../includes/front.php:400
+msgid "Copy link"
+msgstr ""
+
+#. translators: %s: option name
+#: ../includes/front.php:453
+#, php-format
+msgid "Enlarge %s"
+msgstr ""
+
+#: ../includes/front.php:473
+msgid "Your choice"
+msgstr ""
+
+#: ../includes/front.php:474
+msgid "Pick an option"
+msgstr ""
+
+#: ../includes/front.php:484
+msgid "Image preview"
+msgstr ""
+
+#: ../includes/front.php:487
+msgid "Close"
+msgstr ""
+
+#: ../includes/front.php:492
+msgid "Previous"
+msgstr ""
+
+#: ../includes/front.php:497
+msgid "Next"
+msgstr ""
+
+#: ../includes/front.php:543
+msgid "This poll no longer exists."
+msgstr ""
